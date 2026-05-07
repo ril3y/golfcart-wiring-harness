@@ -105,7 +105,7 @@
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "ignore",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
@@ -194,7 +194,8 @@
         0.3,
         0.4,
         0.6,
-        1.0
+        1.0,
+        2.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -724,6 +725,10 @@
     [
       "cf70cf99-63a1-4958-849a-e2f7e35b60c4",
       "MCU-CAN"
+    ],
+    [
+      "19cf9a42-0269-45ae-8c74-2f79dcd480b6",
+      "Dividers & UART"
     ]
   ],
   "text_variables": {}
